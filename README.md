@@ -1,16 +1,66 @@
-# React + Vite
+# 📝 React Todo List App
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+A simple and responsive **Todo List Application** built using **React and Tailwind CSS**.
 
-Currently, two official plugins are available:
+Users can add, manage, and delete tasks with a clean and modern interface.
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Babel](https://babeljs.io/) (or [oxc](https://oxc.rs) when used in [rolldown-vite](https://vite.dev/guide/rolldown)) for Fast Refresh
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/) for Fast Refresh
+---
 
-## React Compiler
+## 🌐 Live Demo
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+🔗 **Project Link:**  
+https://monumental-travesseiro-c9c28f.netlify.app/
 
-## Expanding the ESLint configuration
+---
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+## 🚀 Features
+
+- Add new tasks
+- Delete tasks
+- Responsive design
+- Modern UI using Tailwind CSS
+- Background image support
+- Component-based React structure
+
+---
+
+## 🛠 Tech Stack
+
+- React
+- Tailwind CSS
+- JavaScript
+- Vite
+- CSS
+
+---
+
+## 📂 Project Structure
+
+```
+todo-list-react
+│
+├── public
+│
+├── src
+│   ├── assets
+│   │   └── background.jpg
+│   │
+│   ├── components
+│   │   └── Navbar.jsx
+│   │
+│   ├── App.jsx
+│   ├── App.css
+│   ├── index.css
+│   └── main.jsx
+│
+└── README.md
+```
+
+---
+
+
+
+## 👨‍💻 Author
+
+Ansuman Satapathy
+GitHub: https://github.com/Ansuman3010
